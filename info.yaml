@@ -12,10 +12,10 @@ project:
                         # Analog projects (analog_pins > 0): 1x2 or 2x2
 
   # How many analog pins does your project use? Set to 0 for a custom GDS without analog pins.
-  analog_pins: 4        # Valid values: 0 to 6
+  analog_pins: 2        # Valid values: 0 to 6
 
   # Your top module name must start with "tt_um_". Make it unique by including your github username:
-  top_module:  "tt_alangggg_open_loop_vco_adc"
+  top_module:  "tt_um_alangggg_vco_adc"
 
   # List your project's source files here. Source files must be in ./src and you must list each source file separately, one per line:
   source_files:        
@@ -58,8 +58,8 @@ pinout:
   # Leave these empty if analog_pins is 0.
   ua[0]: "VINP"
   ua[1]: "VINN"
-  ua[2]: "VREF"
-  ua[3]: "VTEST"
+  ua[2]: ""
+  ua[3]: ""
   ua[4]: ""
   ua[5]: ""
 
